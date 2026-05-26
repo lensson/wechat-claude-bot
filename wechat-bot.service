@@ -1,0 +1,14 @@
+[Unit]
+Description=WeChat Claude Bot
+After=network.target
+
+[Service]
+Type=simple
+User=lensson
+WorkingDirectory=/home/lensson/projects/wechat-claude-bot
+ExecStart=/home/lensson/projects/wechat-claude-bot/run.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
